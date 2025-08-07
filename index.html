@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>IBM Data Science Tools</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">TechZone</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#ibm">IBM Data Science Tools</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+    </nav>
+
+    <section id="home" class="section">
+      <h1>Welcome to TechZone</h1>
+      <p>Your learning hub for technology tools.</p>
+    </section>
+
+    <section id="ibm" class="section">
+      <div class="poster">
+        <div class="title">IBM DATA SCIENCE TOOLS</div>
+        <div class="arrow arrow1">↘</div>
+        <div class="arrow arrow2">↓</div>
+        <div class="arrow arrow3">↙</div>
+        <div class="tools">
+          <div class="tool">
+            <div class="icon">∑α÷</div>
+            <h3>IBM SPSS Statistics</h3>
+            <p>
+              A powerful statistical analysis and predictive modeling tool used
+              for data analysis, hypothesis testing, and machine learning. It is
+              widely used in research, business intelligence, and social
+              sciences.
+            </p>
+          </div>
+
+          <div class="tool">
+            <div class="ibm-logo blue">
+              <span>IBM</span><span>COGNOS</span><span>ANALYTICS</span>
+            </div>
+            <h3>IBM Cognos Analytics</h3>
+            <p>
+              A business intelligence and analytics platform that provides data
+              visualization, reporting, and AI-powered insights. It helps
+              organizations make data-driven decisions with interactive
+              dashboards.
+            </p>
+          </div>
+
+          <div class="tool">
+            <div class="ibm-logo">
+              <span>IBM</span><span class="green">DB2</span>
+            </div>
+            <h3>IBM DB2</h3>
+            <p>
+              A relational database management system designed for
+              high-performance data storage and analytics. It supports AI-driven
+              automation, scalability, and multi-cloud environments.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact Us</h2>
+      <p>Email: info@techzone.com</p>
+      <p>Phone: +91 98765 43210</p>
+    </section>
+
+    <footer>&copy; 2025 TechZone. All rights reserved.</footer>
+
+    <script>
+      const hamburger = document.querySelector(".hamburger");
+      const navLinks = document.querySelector(".nav-links");
+
+      hamburger.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+        hamburger.classList.toggle("toggle");
+      });
+
+      document.querySelectorAll(".nav-links a").forEach((link) => {
+        link.addEventListener("click", () => {
+          navLinks.classList.remove("active");
+          hamburger.classList.remove("toggle");
+        });
+      });
+    </script>
+  </body>
+</html>
